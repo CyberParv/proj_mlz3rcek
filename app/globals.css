@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@300;400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-heading: "Space Grotesk";
+  --font-body: "Inter";
+  --radius: 0rem;
+
+  --primary: 0 0% 100%;
+  --primary-foreground: 0 0% 4%;
+  --secondary: 0 0% 4%;
+  --secondary-foreground: 0 0% 100%;
+  --accent: 0 0% 83%;
+  --accent-foreground: 0 0% 4%;
+  --background: 0 0% 4%;
+  --foreground: 0 0% 98%;
+  --muted: 0 0% 9%;
+  --muted-foreground: 0 0% 64%;
+  --border: 0 0% 15%;
+  --ring: 0 0% 100%;
+  --destructive: 0 84% 60%;
+  --card: 0 0% 8%;
+  --card-foreground: 0 0% 98%;
+  --section-spacing: 6rem;
+}
+
+body {
+  @apply bg-background text-foreground font-body antialiased;
+}
